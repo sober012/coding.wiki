@@ -6,6 +6,7 @@ git config --global user.email "sober012@naver.com"
 ```
 
 ### 로컬 저장소 생성
+소스가 있는 폴더로 이동한다
 
 ```
 git init 
