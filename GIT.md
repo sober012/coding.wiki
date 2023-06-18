@@ -2,7 +2,7 @@
 
 ```
 git config --global user.name "sober012"
-git config --global user.email 
+git config --global user.email "sober012@naver.com"
 ```
 
 ### 로컬 저장소 생성
