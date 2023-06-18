@@ -1,0 +1,49 @@
+### 초기 설정
+
+```
+git config --global user.name "sober012"
+git config --global user.email 
+```
+
+### 로컬 저장소 생성
+
+```
+git init 
+```
+
+### 로컬 저장소의 파일 추가
+
+```
+git add . 
+```
+
+특정 파일(test.txt)이면 
+git add test.txt
+
+### 로컬 저장소의 파일 상태 확인
+```
+git status
+```
+
+### 로컬 저장소에 커밋
+
+```
+git commit -m '원하는 메세지'
+```
+
+### 깃허브 원격 저장소 추가
+
+```
+git remote add origin https://github.com/sober012/coding.git
+git remote -v
+```
+
+### 깃허브에 코드 업로드(push)
+
+```
+git branch
+git push origin master
+```
+
+
+
