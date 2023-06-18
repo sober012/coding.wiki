@@ -46,4 +46,24 @@ git push origin master
 ```
 
 
+### 깃허브에 코드 다운로드(pull & fetch)
+pull : merge 명령어 사용
+fetch : merge 명령어 사용하지 않음
+
+```
+git fetch origin
+git log --decorate --all --oneline
+git diff HEAD origin/master
+```
+
+```
+git pull origin master
+git log --decorate --all --oneline
+```
+
+### 깃허브 원격 저장소 clone
+
+```
+git clone https://github.com/sober012/coding.git
+```
 
